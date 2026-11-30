@@ -1,37 +1,78 @@
 {
  "mode": "daily",
- "started_at": "2026-11-29T07:36:54+00:00",
+ "started_at": "2026-11-30T07:29:34+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 7,
+   "seconds": 5,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 210,
-   "error_count": 0,
-   "error_lines": []
+   "seconds": 2454,
+   "error_count": 84,
+   "error_lines": [
+    "  Giving up on 'Bertha Hernandez Becerra' after a fresh-browser retry.",
+    "Browser session error on 'Adan Mercado' (attempt 1/2): TimeoutException: Message:",
+    "Browser session error on 'Adan Mercado' (attempt 2/2): TimeoutException: Message:",
+    "  Giving up on 'Adan Mercado' after a fresh-browser retry.",
+    "Browser session error on 'Forrest Ives Barber III' (attempt 1/2): TimeoutException: Message:",
+    "Browser session error on 'Forrest Ives Barber III' (attempt 2/2): TimeoutException: Message:",
+    "  Giving up on 'Forrest Ives Barber III' after a fresh-browser retry.",
+    "Browser session error on 'Suzan Andrews MacHarg' (attempt 1/2): TimeoutException: Message:",
+    "Browser session error on 'Suzan Andrews MacHarg' (attempt 2/2): TimeoutException: Message:",
+    "  Giving up on 'Suzan Andrews MacHarg' after a fresh-browser retry.",
+    "Browser session error on 'Robert (Bob) F. DeLorey' (attempt 1/2): TimeoutException: Message:",
+    "Browser session error on 'Robert (Bob) F. DeLorey' (attempt 2/2): TimeoutException: Message:",
+    "  Giving up on 'Robert (Bob) F. DeLorey' after a fresh-browser retry.",
+    "Browser session error on 'Manuel Robert Chavez' (attempt 1/2): TimeoutException: Message:",
+    "Browser session error on 'Manuel Robert Chavez' (attempt 2/2): TimeoutException: Message:",
+    "  Giving up on 'Manuel Robert Chavez' after a fresh-browser retry.",
+    "Browser session error on 'Thresa Goodman' (attempt 1/2): TimeoutException: Message:",
+    "Browser session error on 'Thresa Goodman' (attempt 2/2): TimeoutException: Message:",
+    "  Giving up on 'Thresa Goodman' after a fresh-browser retry.",
+    "Browser session error on 'David Fernando Saavedra Alvardo' (attempt 1/2): TimeoutException: Message:",
+    "Browser session error on 'David Fernando Saavedra Alvardo' (attempt 2/2): TimeoutException: Message:",
+    "  Giving up on 'David Fernando Saavedra Alvardo' after a fresh-browser retry.",
+    "Browser session error on 'Efrain Robles Villalobos' (attempt 1/2): TimeoutException: Message:",
+    "Browser session error on 'Efrain Robles Villalobos' (attempt 2/2): TimeoutException: Message:",
+    "  Giving up on 'Efrain Robles Villalobos' after a fresh-browser retry.",
+    "Browser session error on 'Juan D. Lopez Perez' (attempt 1/2): TimeoutException: Message:",
+    "Browser session error on 'Juan D. Lopez Perez' (attempt 2/2): TimeoutException: Message:",
+    "  Giving up on 'Juan D. Lopez Perez' after a fresh-browser retry.",
+    "Browser session error on 'Doris Joan Smiley' (attempt 1/2): TimeoutException: Message:",
+    "Browser session error on 'Doris Joan Smiley' (attempt 2/2): TimeoutException: Message:",
+    "  Giving up on 'Doris Joan Smiley' after a fresh-browser retry.",
+    "Browser session error on 'Juan Miranda' (attempt 1/2): TimeoutException: Message:",
+    "Browser session error on 'Juan Miranda' (attempt 2/2): TimeoutException: Message:",
+    "  Giving up on 'Juan Miranda' after a fresh-browser retry.",
+    "Browser session error on 'Janet E. Huebner' (attempt 1/2): TimeoutException: Message:",
+    "Browser session error on 'Janet E. Huebner' (attempt 2/2): TimeoutException: Message:",
+    "  Giving up on 'Janet E. Huebner' after a fresh-browser retry.",
+    "Browser session error on 'Wacel Clyde Harvick' (attempt 1/2): TimeoutException: Message:",
+    "Browser session error on 'Wacel Clyde Harvick' (attempt 2/2): TimeoutException: Message:",
+    "  Giving up on 'Wacel Clyde Harvick' after a fresh-browser retry."
+   ]
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 69,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 15,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-11-29T07:41:54+00:00"
+ "finished_at": "2026-11-30T08:10:34+00:00"
 }
