@@ -1,40 +1,37 @@
 {
  "mode": "daily",
- "started_at": "2026-11-30T07:26:52+00:00",
+ "started_at": "2026-12-01T08:05:33+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 17,
+   "seconds": 6,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 65,
-   "error_count": 2,
-   "error_lines": [
-    "Error during search for 'Richard Moore': TimeoutException: Message:",
-    "Error during search for 'Gregory James McManemin': TimeoutException: Message:"
-   ]
+   "seconds": 6,
+   "error_count": 0,
+   "error_lines": []
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 0,
+   "seconds": 1,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 0,
+   "seconds": 1,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-11-30T07:28:15+00:00"
+ "finished_at": "2026-12-01T08:05:46+00:00"
 }
