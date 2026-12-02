@@ -1,6 +1,6 @@
 {
  "mode": "daily",
- "started_at": "2026-12-01T07:09:10+00:00",
+ "started_at": "2026-12-02T07:08:46+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
@@ -14,9 +14,13 @@
   {
    "script": "SLK$.py",
    "returncode": 0,
-   "seconds": 107,
-   "error_count": 11,
+   "seconds": 137,
+   "error_count": 15,
    "error_lines": [
+    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
+    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
+    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
+    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
@@ -33,17 +37,17 @@
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 143,
+   "seconds": 171,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 15,
+   "seconds": 43,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-01T07:13:58+00:00"
+ "finished_at": "2026-12-02T07:14:59+00:00"
 }

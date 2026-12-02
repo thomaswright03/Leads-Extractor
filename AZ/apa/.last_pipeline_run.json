@@ -1,6 +1,6 @@
 {
  "mode": "daily",
- "started_at": "2026-12-01T08:04:51+00:00",
+ "started_at": "2026-12-02T08:12:43+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
@@ -14,9 +14,11 @@
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 36,
-   "error_count": 0,
-   "error_lines": []
+   "seconds": 30,
+   "error_count": 1,
+   "error_lines": [
+    "  WARNING: 'Williams' search spans 3 pages - only page 1 is searched."
+   ]
   },
   {
    "script": "DC.py",
@@ -33,5 +35,5 @@
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-01T08:05:33+00:00"
+ "finished_at": "2026-12-02T08:13:19+00:00"
 }

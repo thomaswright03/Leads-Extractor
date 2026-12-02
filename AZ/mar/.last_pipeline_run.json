@@ -1,27 +1,30 @@
 {
  "mode": "daily",
- "started_at": "2026-12-01T07:41:09+00:00",
+ "started_at": "2026-12-02T07:41:01+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 12,
+   "seconds": 11,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 638,
-   "error_count": 0,
-   "error_lines": []
+   "seconds": 958,
+   "error_count": 2,
+   "error_lines": [
+    "Error during search for 'Phillip Phelps': TimeoutException: Message:",
+    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=Phillip+Phelps&mod=sm&search-type=rp&page=1 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page at "
+   ]
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 771,
+   "seconds": 934,
    "error_count": 0,
    "error_lines": []
   },
@@ -33,5 +36,5 @@
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-01T08:04:51+00:00"
+ "finished_at": "2026-12-02T08:12:43+00:00"
 }

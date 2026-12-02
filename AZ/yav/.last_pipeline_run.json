@@ -1,6 +1,6 @@
 {
  "mode": "daily",
- "started_at": "2026-12-01T08:23:58+00:00",
+ "started_at": "2026-12-02T08:29:51+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
@@ -14,9 +14,13 @@
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 69,
-   "error_count": 0,
-   "error_lines": []
+   "seconds": 116,
+   "error_count": 3,
+   "error_lines": [
+    "Error during search for 'David Charles Distad': Message:",
+    "Error during search for 'David C. Roggow': Message:",
+    "Error during search for 'Kathleen M Mauldin': Message:"
+   ]
   },
   {
    "script": "DC.py",
@@ -33,5 +37,5 @@
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-01T08:25:13+00:00"
+ "finished_at": "2026-12-02T08:31:53+00:00"
 }
