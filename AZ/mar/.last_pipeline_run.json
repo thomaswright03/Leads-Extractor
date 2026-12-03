@@ -1,40 +1,56 @@
 {
  "mode": "daily",
- "started_at": "2026-12-02T07:41:01+00:00",
+ "started_at": "2026-12-03T07:24:16+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 11,
+   "seconds": 10,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 958,
-   "error_count": 2,
+   "seconds": 981,
+   "error_count": 18,
    "error_lines": [
-    "Error during search for 'Phillip Phelps': TimeoutException: Message:",
-    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=Phillip+Phelps&mod=sm&search-type=rp&page=1 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page at "
+    "Error during search for 'Darlene Burton (Hancock)': TimeoutException: Message:",
+    "  Stuck on: title='mcassessor.maricopa.gov | 520: Web server is returning an unknown error' url=https://mcassessor.maricopa.gov/mcs/?q=Darlene+Burton&mod=sm&search-type=rp&page=1 body='Web server is returning an unknown error Error code 520 | Visit cloudflare.com for more information. | 2026-12-03 0",
+    "Error during search for 'Daniel Schmidt': TimeoutException: Message:",
+    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=Daniel+Schmidt&mod=sm&search-type=rp&page=1 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page at ",
+    "Error during search for 'Rev. Peter ChangHyung Park': TimeoutException: Message:",
+    "Error during search for 'Joseph David Hayes': TimeoutException: Message:",
+    "  Stuck on: title='mcassessor.maricopa.gov | 520: Web server is returning an unknown error' url=https://mcassessor.maricopa.gov/mcs/?q=Joseph+Hayes&mod=sm&search-type=rp&page=1 body='Web server is returning an unknown error Error code 520 | Visit cloudflare.com for more information. | 2026-12-03 07:",
+    "Error during search for 'John Gilbert Henderson': TimeoutException: Message:",
+    "  Stuck on: title='mcassessor.maricopa.gov | 520: Web server is returning an unknown error' url=https://mcassessor.maricopa.gov/mcs/?q=John+Henderson&mod=sm&search-type=rp&page=1 body='Web server is returning an unknown error Error code 520 | Visit cloudflare.com for more information. | 2026-12-03 0",
+    "Error during search for 'Mary B. Moreno': TimeoutException: Message:",
+    "  Stuck on: title='mcassessor.maricopa.gov | 520: Web server is returning an unknown error' url=https://mcassessor.maricopa.gov/mcs/?q=Mary+Moreno&mod=sm&search-type=rp&page=2 body='Web server is returning an unknown error Error code 520 | Visit cloudflare.com for more information. | 2026-12-03 07:3",
+    "Error during search for 'Kenneth Wilson': TimeoutException: Message:",
+    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=Kenneth+Wilson&mod=sm&search-type=rp&page=1 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page at ",
+    "Error during search for 'Ann Marie (Fenhaus) Larson': TimeoutException: Message:",
+    "Error during search for 'Dennis Wade Sullivan': TimeoutException: Message:",
+    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=Dennis+Sullivan&mod=sm&search-type=rp&page=1 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page at",
+    "Error during search for 'Thomas Henry Green': TimeoutException: Message:",
+    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=Thomas+Green&mod=sm&search-type=rp&page=4 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page at ht"
    ]
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 934,
+   "seconds": 925,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-02T08:12:43+00:00"
+ "finished_at": "2026-12-03T07:56:12+00:00"
 }
