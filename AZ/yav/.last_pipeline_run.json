@@ -1,25 +1,24 @@
 {
  "mode": "daily",
- "started_at": "2026-12-04T08:10:36+00:00",
+ "started_at": "2026-12-05T08:05:18+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 5,
+   "seconds": 4,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 143,
-   "error_count": 3,
+   "seconds": 77,
+   "error_count": 2,
    "error_lines": [
-    "Error during search for 'Mary Alice Helgerson': Message:",
-    "Error during search for 'Donald Fisher': Message:",
-    "Error during search for 'Robert Frank Gates': Message:"
+    "Error during search for 'Marjorie Marie Rogge': Message:",
+    "Error during search for 'Gene E. Fritts': Message:"
    ]
   },
   {
@@ -37,5 +36,5 @@
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-04T08:13:04+00:00"
+ "finished_at": "2026-12-05T08:06:40+00:00"
 }

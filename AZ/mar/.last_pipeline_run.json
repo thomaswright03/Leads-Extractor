@@ -1,27 +1,31 @@
 {
  "mode": "daily",
- "started_at": "2026-12-04T07:20:53+00:00",
+ "started_at": "2026-12-05T07:13:16+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 10,
+   "seconds": 8,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 981,
-   "error_count": 0,
-   "error_lines": []
+   "seconds": 1104,
+   "error_count": 3,
+   "error_lines": [
+    "Error during search for 'Sofia Bitangacha': TimeoutException: Message:",
+    "Error during search for 'Paul McTygue': TimeoutException: Message:",
+    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=Paul+McTygue&mod=sm&search-type=rp&page=1 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page at ht"
+   ]
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 1229,
+   "seconds": 1321,
    "error_count": 0,
    "error_lines": []
   },
@@ -33,5 +37,5 @@
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-04T07:57:54+00:00"
+ "finished_at": "2026-12-05T07:53:49+00:00"
 }
