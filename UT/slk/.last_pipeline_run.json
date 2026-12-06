@@ -1,20 +1,20 @@
 {
  "mode": "daily",
- "started_at": "2026-12-05T07:01:51+00:00",
- "ok": false,
- "failed_step": "SLK$.py",
+ "started_at": "2026-12-06T07:01:58+00:00",
+ "ok": true,
+ "failed_step": null,
  "steps": [
   {
    "script": "SLKobi.py",
    "returncode": 0,
-   "seconds": 6,
+   "seconds": 12,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "SLK$.py",
-   "returncode": 1,
-   "seconds": 205,
+   "returncode": 0,
+   "seconds": 175,
    "error_count": 20,
    "error_lines": [
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
@@ -31,14 +31,30 @@
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
-    "Traceback (most recent call last):",
-    "    self.error_handler.check_response(response)",
-    "  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/selenium/webdriver/remote/errorhandler.py\", line 234, in check_response",
-    "    raise exception_class(message, screen, stacktrace)",
-    "selenium.common.exceptions.SessionNotCreatedException: Message: session not created: cannot connect to chrome at 127.0.0.1:47911",
-    "from chrome not reachable; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception"
+    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
+    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
+    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
+    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
+    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
+    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'."
    ]
+  },
+  {
+   "script": "DC.py",
+   "returncode": 0,
+   "seconds": 196,
+   "error_count": 1,
+   "error_lines": [
+    "Error processing 'Elaine Blight' (attempt 1/3): Message:"
+   ]
+  },
+  {
+   "script": "pricer.py",
+   "returncode": 0,
+   "seconds": 68,
+   "error_count": 0,
+   "error_lines": []
   }
  ],
- "finished_at": "2026-12-05T07:05:22+00:00"
+ "finished_at": "2026-12-06T07:09:29+00:00"
 }

@@ -1,6 +1,6 @@
 {
  "mode": "daily",
- "started_at": "2026-12-05T07:05:22+00:00",
+ "started_at": "2026-12-06T07:09:29+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
@@ -14,24 +14,24 @@
   {
    "script": "SLK$.py",
    "returncode": 0,
-   "seconds": 125,
+   "seconds": 23,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 184,
+   "seconds": 102,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 0,
+   "seconds": 1,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-05T07:10:49+00:00"
+ "finished_at": "2026-12-06T07:11:53+00:00"
 }
