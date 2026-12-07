@@ -1,68 +1,31 @@
 {
  "mode": "daily",
- "started_at": "2026-12-06T07:14:07+00:00",
+ "started_at": "2026-12-07T07:17:17+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 21,
+   "seconds": 7,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 1959,
-   "error_count": 69,
+   "seconds": 469,
+   "error_count": 3,
    "error_lines": [
-    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=Robert+Lampack&mod=sm&search-type=rp&page=1 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page at ",
-    "Error during search for 'THOMAS EDWIN BISHOFBERGER SR.': TimeoutException: Message:",
-    "  Stuck on: title='mcassessor.maricopa.gov | 520: Web server is returning an unknown error' url=https://mcassessor.maricopa.gov/mcs/?q=THOMAS+BISHOFBERGER&mod=sm&search-type=rp&page=1 body='Web server is returning an unknown error Error code 520 | Visit cloudflare.com for more information. | 2026-12",
-    "Error during search for 'John Ioan Novac': TimeoutException: Message:",
-    "  Stuck on: title='mcassessor.maricopa.gov | 520: Web server is returning an unknown error' url=https://mcassessor.maricopa.gov/mcs/?q=John+Novac&mod=sm&search-type=rp&page=1 body='Web server is returning an unknown error Error code 520 | Visit cloudflare.com for more information. | 2026-12-06 07:29",
-    "Error during search for 'John E Hayes Jr.': TimeoutException: Message:",
-    "Error during search for 'Eulogio Haro Vela Jr': TimeoutException: Message:",
-    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=Eulogio+Vela&mod=sm&search-type=rp&page=1 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page at ht",
-    "Error during search for 'Terry Douglas Meier': TimeoutException: Message:",
-    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=Terry+Meier&mod=sm&search-type=rp&page=1 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page at htt",
-    "Error during search for 'Rockelle Marie Hauer': TimeoutException: Message:",
-    "Error during search for 'Jeffrey Kogan': TimeoutException: Message:",
-    "Error during search for 'Rhonda Elizabeth Kemmer (Stauss)': TimeoutException: Message:",
-    "Error during search for 'Jay Steven Christensen': TimeoutException: Message:",
-    "Error during search for 'Lorraine Kay Boltz': TimeoutException: Message:",
-    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=Lorraine+Boltz&mod=sm&search-type=rp&page=1 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page at ",
-    "Error during search for 'Robert Markley': TimeoutException: Message:",
-    "Error during search for 'William Byrle Richardson': TimeoutException: Message:",
-    "Error during search for 'Jody Zadra': TimeoutException: Message:",
-    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=Jody+Zadra&mod=sm&search-type=rp&page=1 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page at http",
-    "Error during search for 'Diana Estelle Roanhouse': TimeoutException: Message:",
-    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=Diana+Roanhouse&mod=sm&search-type=rp&page=1 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page at",
-    "Error during search for 'Cynthia K Warnier': TimeoutException: Message:",
-    "Error during search for 'James (Jim) Arlen Burkett': TimeoutException: Message:",
-    "Error during search for 'Gerald Rubio Duran': TimeoutException: Message:",
-    "Error during search for 'Eva B. Miller': TimeoutException: Message:",
-    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=Eva+Miller&mod=sm&search-type=rp&page=1 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page at http",
-    "Error during search for 'William R. Shover': TimeoutException: Message:",
-    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=William+Shover&mod=sm&search-type=rp&page=1 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page at ",
-    "Error during search for 'Gerald Keil': TimeoutException: Message:",
-    "Error during search for 'Rebecca Ann Sherbenou': TimeoutException: Message:",
-    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=Rebecca+Sherbenou&mod=sm&search-type=rp&page=1 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page ",
-    "Error during search for 'Juliette P. Belair': TimeoutException: Message:",
-    "  Stuck on: title='mcassessor.maricopa.gov | 520: Web server is returning an unknown error' url=https://mcassessor.maricopa.gov/mcs/?q=Juliette+Belair&mod=sm&search-type=rp&page=1 body='Web server is returning an unknown error Error code 520 | Visit cloudflare.com for more information. | 2026-12-06 ",
-    "Error during search for 'Shirlyn Deen Diaz': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=33431): Read timed out. (read timeout=120)",
-    "  Stuck on: title='mcassessor.maricopa.gov | 524: A timeout occurred' url=https://mcassessor.maricopa.gov/mcs/?q=Shirlyn+Diaz&mod=sm&search-type=rp&page=1 body='A timeout occurred Error code 524 | Visit cloudflare.com for more information. | 2026-12-06 07:45:03 UTC | You | Browser | Working | Ashbur",
-    "Error during search for 'Sandra Clark': TimeoutException: Message:",
-    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=Sandra+Clark&mod=sm&search-type=rp&page=1 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page at ht",
-    "Error during search for 'Rayful Rose Dugan': TimeoutException: Message:",
-    "Error during search for 'Frances E. Roth': TimeoutException: Message:"
+    "Error during search for 'J. Rodney Smith': TimeoutException: Message:",
+    "  Stuck on: title=\"Page not found: Maricopa County Assessor's Office\" url=https://mcassessor.maricopa.gov/mcs/?q=J.+Smith&mod=sm&search-type=rp&page=3 body=\"404 | There was a internal error detected and operation has stopped. Please contact system support. | 404 (Page not found) | The page at https:",
+    "Error during search for 'Laura Lee Phillips (Gratz)': TimeoutException: Message:"
    ]
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 31,
+   "seconds": 409,
    "error_count": 0,
    "error_lines": []
   },
@@ -74,5 +37,5 @@
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-06T07:47:38+00:00"
+ "finished_at": "2026-12-07T07:32:03+00:00"
 }

@@ -1,23 +1,22 @@
 {
  "mode": "daily",
- "started_at": "2026-12-06T07:01:58+00:00",
+ "started_at": "2026-12-07T07:05:00+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "SLKobi.py",
    "returncode": 0,
-   "seconds": 12,
+   "seconds": 9,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "SLK$.py",
    "returncode": 0,
-   "seconds": 175,
-   "error_count": 20,
+   "seconds": 161,
+   "error_count": 19,
    "error_lines": [
-    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
@@ -42,19 +41,17 @@
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 196,
-   "error_count": 1,
-   "error_lines": [
-    "Error processing 'Elaine Blight' (attempt 1/3): Message:"
-   ]
+   "seconds": 195,
+   "error_count": 0,
+   "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 68,
+   "seconds": 53,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-06T07:09:29+00:00"
+ "finished_at": "2026-12-07T07:11:58+00:00"
 }
