@@ -1,22 +1,26 @@
 {
  "mode": "daily",
- "started_at": "2026-12-07T07:44:40+00:00",
+ "started_at": "2026-12-08T08:09:04+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 4,
+   "seconds": 8,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 21,
-   "error_count": 0,
-   "error_lines": []
+   "seconds": 82,
+   "error_count": 3,
+   "error_lines": [
+    "Error during search for 'Nancy Norma White': Message:",
+    "Error during search for 'Mary Grace Avery (Catsman)': Message:",
+    "Error during search for 'David Tyrrell': Message:"
+   ]
   },
   {
    "script": "DC.py",
@@ -33,5 +37,5 @@
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-07T07:45:06+00:00"
+ "finished_at": "2026-12-08T08:10:35+00:00"
 }

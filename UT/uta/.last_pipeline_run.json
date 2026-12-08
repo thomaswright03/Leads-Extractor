@@ -1,27 +1,27 @@
 {
  "mode": "daily",
- "started_at": "2026-12-07T07:11:58+00:00",
+ "started_at": "2026-12-08T07:07:20+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "SLKobi.py",
    "returncode": 0,
-   "seconds": 19,
+   "seconds": 18,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "SLK$.py",
    "returncode": 0,
-   "seconds": 12,
+   "seconds": 114,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 72,
+   "seconds": 179,
    "error_count": 0,
    "error_lines": []
   },
@@ -33,5 +33,5 @@
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-07T07:13:41+00:00"
+ "finished_at": "2026-12-08T07:12:31+00:00"
 }
