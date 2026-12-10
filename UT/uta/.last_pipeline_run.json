@@ -1,6 +1,6 @@
 {
  "mode": "daily",
- "started_at": "2026-12-09T07:10:01+00:00",
+ "started_at": "2026-12-10T07:08:26+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
@@ -14,24 +14,40 @@
   {
    "script": "SLK$.py",
    "returncode": 0,
-   "seconds": 185,
-   "error_count": 0,
-   "error_lines": []
+   "seconds": 16,
+   "error_count": 15,
+   "error_lines": [
+    "Error searching for 'Diana L. Smith': Message: unknown error: net::ERR_CONNECTION_REFUSED",
+    "Error searching for 'CYNTHIA FRANKS GOODMAN': Message: unknown error: net::ERR_CONNECTION_REFUSED",
+    "Error searching for 'Melinda Ann Mohl Cardon': Message: unknown error: net::ERR_CONNECTION_REFUSED",
+    "Error searching for 'Ashton Labarca': Message: unknown error: net::ERR_CONNECTION_REFUSED",
+    "Error searching for 'Edward Lee Crossman': Message: unknown error: net::ERR_CONNECTION_REFUSED",
+    "Error searching for 'Kenneth Elin Nielson': Message: unknown error: net::ERR_CONNECTION_REFUSED",
+    "Error searching for 'Marty R Jensen': Message: unknown error: net::ERR_CONNECTION_REFUSED",
+    "Error searching for 'Marilyn Hope': Message: unknown error: net::ERR_CONNECTION_REFUSED",
+    "Error searching for 'Thomas Henry Anderegg': Message: unknown error: net::ERR_CONNECTION_REFUSED",
+    "Error searching for 'Elsie \"Darlene\" Jones Davis': Message: unknown error: net::ERR_CONNECTION_REFUSED",
+    "Error searching for 'Susan Hales Dignan': Message: unknown error: net::ERR_CONNECTION_REFUSED",
+    "Error searching for 'Teddy (Thelda) Loveless Daniel': Message: unknown error: net::ERR_CONNECTION_REFUSED",
+    "Error searching for 'Danny Lynn Strain': Message: unknown error: net::ERR_CONNECTION_REFUSED",
+    "Error searching for 'Ernest Mark Zobrist': Message: unknown error: net::ERR_CONNECTION_REFUSED",
+    "Error searching for 'Dale Fuelling': Message: unknown error: net::ERR_CONNECTION_REFUSED"
+   ]
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 281,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-09T07:18:07+00:00"
+ "finished_at": "2026-12-10T07:09:01+00:00"
 }

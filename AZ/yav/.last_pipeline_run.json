@@ -1,22 +1,29 @@
 {
  "mode": "daily",
- "started_at": "2026-12-09T08:05:19+00:00",
+ "started_at": "2026-12-10T07:53:24+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 18,
+   "seconds": 8,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 41,
-   "error_count": 0,
-   "error_lines": []
+   "seconds": 234,
+   "error_count": 6,
+   "error_lines": [
+    "Error during search for 'Norman S. Wolfrom': Message:",
+    "Error during search for 'Anna S. Rizzi': Message:",
+    "Error during search for 'Teresa Ann Martin': Message:",
+    "Error during search for 'Joanette Underhill': Message:",
+    "Error during search for 'Philip Carl Brown': Message:",
+    "Error during search for 'Lucy Joy Eustice': Message:"
+   ]
   },
   {
    "script": "DC.py",
@@ -33,5 +40,5 @@
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-09T08:06:20+00:00"
+ "finished_at": "2026-12-10T07:57:27+00:00"
 }
