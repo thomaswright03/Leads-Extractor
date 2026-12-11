@@ -1,27 +1,68 @@
 {
  "mode": "daily",
- "started_at": "2026-12-10T07:11:34+00:00",
+ "started_at": "2026-12-11T07:28:37+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 16,
+   "seconds": 17,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 724,
-   "error_count": 0,
-   "error_lines": []
+   "seconds": 6128,
+   "error_count": 62,
+   "error_lines": [
+    "Error during search for 'Steven Palnes': TimeoutException: Message:",
+    "Error during search for 'Rick Allan Younker': TimeoutException: Message:",
+    "Error during search for 'Llewellyn Holland': TimeoutException: Message:",
+    "Error during search for 'Georganna Allen Tait': TimeoutException: Message:",
+    "Error during search for 'Donna J Stoller': TimeoutException: Message:",
+    "Error during search for 'Suzanne Haddon Campbell': TimeoutException: Message:",
+    "Error during search for 'Thelma Eloise Dorsey': TimeoutException: Message:",
+    "Error during search for 'Lois Marie Thalacker': TimeoutException: Message:",
+    "Error during search for 'Richard Paul Ducharme Sr.': TimeoutException: Message:",
+    "Error during search for 'June Kathrine Miller': TimeoutException: Message:",
+    "Error during search for 'Jimmie Gale Ratliff': TimeoutException: Message:",
+    "Error during search for 'Mary C. Rollwagen': TimeoutException: Message:",
+    "Error during search for 'James E. Corcoran': TimeoutException: Message:",
+    "Error during search for 'Patrica A. (Murphy) Palmer': TimeoutException: Message:",
+    "Error during search for 'Carrie Taylor': TimeoutException: Message:",
+    "Error during search for 'Gregory Thomas Bennings': TimeoutException: Message:",
+    "Error during search for 'Virginia O. Smith': TimeoutException: Message:",
+    "Error during search for 'Vance Chris Emmert Jr.': TimeoutException: Message:",
+    "Error during search for 'Delores Ann Johnson Kvamme': TimeoutException: Message:",
+    "Error during search for 'Esther Marie Kennedy': TimeoutException: Message:",
+    "Error during search for 'Dwaine Alvin Abbe': TimeoutException: Message:",
+    "Error during search for 'Helen Hougland': TimeoutException: Message:",
+    "Error during search for 'Timothy Frederick Venturi': TimeoutException: Message:",
+    "Error during search for 'Marilyn Dee Meador': TimeoutException: Message:",
+    "Error during search for 'Carol Ann Irwin': TimeoutException: Message:",
+    "Error during search for 'Wilford Noel Logan': TimeoutException: Message:",
+    "Error during search for 'Alexander F Mendez': TimeoutException: Message:",
+    "Error during search for 'Paul Von Berg': TimeoutException: Message:",
+    "Error during search for 'Maria Margarita Rudloff (Ybarra)': TimeoutException: Message:",
+    "Error during search for 'Anthony Joseph Eye': TimeoutException: Message:",
+    "Error during search for 'Mary Soma': TimeoutException: Message:",
+    "Error during search for 'Arden Dwain Kolstad': TimeoutException: Message:",
+    "Error during search for 'Donna Mae Bennett': TimeoutException: Message:",
+    "Error during search for 'Thomas Edward Scotti': TimeoutException: Message:",
+    "Error during search for 'Gary William Harrison, III': TimeoutException: Message:",
+    "Error during search for 'Jean Ann Ihle': TimeoutException: Message:",
+    "Error during search for 'Brent Thompson Sasser Sr.': TimeoutException: Message:",
+    "Error during search for 'Lisa Dauer Jacobs': TimeoutException: Message:",
+    "Error during search for 'Deon Lamel Allen': TimeoutException: Message:",
+    "Error during search for 'Yvonne E. Lake': TimeoutException: Message:"
+   ]
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 1024,
+   "seconds": 1,
    "error_count": 0,
    "error_lines": []
   },
@@ -33,5 +74,5 @@
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-10T07:40:59+00:00"
+ "finished_at": "2026-12-11T09:11:03+00:00"
 }
