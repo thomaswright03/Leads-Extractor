@@ -1,27 +1,23 @@
 {
  "mode": "daily",
- "started_at": "2026-12-11T09:12:29+00:00",
+ "started_at": "2026-12-12T08:42:07+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 12,
+   "seconds": 3,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 608,
-   "error_count": 5,
+   "seconds": 122,
+   "error_count": 1,
    "error_lines": [
-    "Error during search for 'Arlene McGinnis': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=35301): Read timed out. (read timeout=120)",
-    "Error during search for 'Tad Hatch': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=50171): Read timed out. (read timeout=120)",
-    "Error during search for 'Dennis Ajeman': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=36519): Read timed out. (read timeout=120)",
-    "Error during search for 'Tom Norton': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=39273): Read timed out. (read timeout=120)",
-    "Error during search for 'Geoff Bender': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=44427): Read timed out. (read timeout=120)"
+    "Error during search for 'Sandra Ann Terry Hekekia': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=45445): Read timed out. (read timeout=120)"
    ]
   },
   {
@@ -39,5 +35,5 @@
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-11T09:22:49+00:00"
+ "finished_at": "2026-12-12T08:44:13+00:00"
 }
