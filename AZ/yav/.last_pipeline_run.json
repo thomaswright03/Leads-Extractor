@@ -1,42 +1,40 @@
 {
  "mode": "daily",
- "started_at": "2026-12-12T08:52:06+00:00",
+ "started_at": "2026-12-13T07:54:20+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 6,
+   "seconds": 3,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 170,
-   "error_count": 4,
+   "seconds": 66,
+   "error_count": 2,
    "error_lines": [
     "Error during search for 'Anna S. Rizzi': Message:",
-    "Error during search for 'Donald Ray Fisher': Message:",
-    "Error during search for 'Denise Lynne Brooks': Message:",
-    "Error during search for 'Nancy White': Message:"
+    "Error during search for 'Stanley Talbert Williams': Message:"
    ]
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-12T08:55:04+00:00"
+ "finished_at": "2026-12-13T07:55:30+00:00"
 }
