@@ -1,6 +1,6 @@
 {
  "mode": "daily",
- "started_at": "2026-12-13T07:54:20+00:00",
+ "started_at": "2026-12-14T07:51:51+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
@@ -14,11 +14,10 @@
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 66,
-   "error_count": 2,
+   "seconds": 43,
+   "error_count": 1,
    "error_lines": [
-    "Error during search for 'Anna S. Rizzi': Message:",
-    "Error during search for 'Stanley Talbert Williams': Message:"
+    "Error during search for 'Carl James Link': Message:"
    ]
   },
   {
@@ -36,5 +35,5 @@
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-13T07:55:30+00:00"
+ "finished_at": "2026-12-14T07:52:39+00:00"
 }

@@ -1,22 +1,24 @@
 {
  "mode": "daily",
- "started_at": "2026-12-13T07:01:52+00:00",
+ "started_at": "2026-12-14T07:13:47+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "SLKobi.py",
    "returncode": 0,
-   "seconds": 22,
+   "seconds": 21,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "SLK$.py",
    "returncode": 0,
-   "seconds": 97,
-   "error_count": 11,
+   "seconds": 101,
+   "error_count": 13,
    "error_lines": [
+    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
+    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
@@ -33,7 +35,7 @@
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 144,
+   "seconds": 97,
    "error_count": 0,
    "error_lines": []
   },
@@ -47,5 +49,5 @@
    ]
   }
  ],
- "finished_at": "2026-12-13T07:06:46+00:00"
+ "finished_at": "2026-12-14T07:17:57+00:00"
 }

@@ -1,13 +1,13 @@
 {
  "mode": "daily",
- "started_at": "2026-12-13T07:49:55+00:00",
+ "started_at": "2026-12-14T07:46:55+00:00",
  "ok": false,
  "failed_step": "$.py",
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 7,
+   "seconds": 3,
    "error_count": 0,
    "error_lines": []
   },
@@ -23,5 +23,5 @@
    ]
   }
  ],
- "finished_at": "2026-12-13T07:50:53+00:00"
+ "finished_at": "2026-12-14T07:47:49+00:00"
 }

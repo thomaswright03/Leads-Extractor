@@ -1,45 +1,36 @@
 {
  "mode": "daily",
- "started_at": "2026-12-13T07:08:56+00:00",
+ "started_at": "2026-12-14T07:18:31+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 7,
+   "seconds": 11,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 2258,
-   "error_count": 23,
+   "seconds": 1373,
+   "error_count": 14,
    "error_lines": [
+    "Error during search for 'Kimbra Lee Ewbank': TimeoutException: Message:",
+    "Error during search for 'Andrew H. Hendrickson': TimeoutException: Message:",
     "Error during search for 'Jimmie BOLES': TimeoutException: Message:",
     "Error during search for 'Edward Carroll': TimeoutException: Message:",
     "Error during search for 'Violet R. Martinez': TimeoutException: Message:",
+    "Error during search for 'Rose Fischman Weitz': TimeoutException: Message:",
+    "Error during search for 'Bella Kazen': TimeoutException: Message:",
+    "Error during search for 'DEBRA A. GOLDBERG': TimeoutException: Message:",
+    "Error during search for 'Anthony Wayne Winstead': TimeoutException: Message:",
     "Error during search for 'Star Lenora Hellianthus Teter': TimeoutException: Message:",
     "Error during search for 'Robert Allan Walker': TimeoutException: Message:",
-    "Error during search for 'Alice (Anne) Wiggins': TimeoutException: Message:",
-    "Error during search for 'Joseph A. Vasquez': TimeoutException: Message:",
-    "Error during search for 'Anson Carter Egbert': TimeoutException: Message:",
-    "Error during search for 'Rebecca (Becky) Elizabeth Nemmers': TimeoutException: Message:",
-    "Error during search for 'Susan Marie Fauser': TimeoutException: Message:",
-    "Error during search for 'Richard Curtis Jackson': TimeoutException: Message:",
-    "Error during search for 'Mary Halvorson (Slattery)': TimeoutException: Message:",
-    "Error during search for 'Michael Lewis Havard': TimeoutException: Message:",
-    "Error during search for 'GIOSU\u00c8 GEROLAMI': TimeoutException: Message:",
-    "Error during search for 'Lou Robert Liebovich': TimeoutException: Message:",
-    "Error during search for 'Richard (Cookie) Traveler III': TimeoutException: Message:",
-    "Error during search for 'William Andy Shiner': TimeoutException: Message:",
-    "Error during search for 'Elizabeth Cross': TimeoutException: Message:",
-    "Error during search for 'Debra Marie Summers': TimeoutException: Message:",
-    "Error during search for 'Leonard George Glaser': TimeoutException: Message:",
-    "Error during search for 'Martha Kathryn Mosley': TimeoutException: Message:",
-    "Error during search for 'James E. Hanson Jr.': TimeoutException: Message:",
-    "Error during search for 'Paul John Kamp': TimeoutException: Message:"
+    "Error during search for 'Madeline Kathleen Solomon': TimeoutException: Message:",
+    "Error during search for 'Lyna T. Sanders': TimeoutException: Message:",
+    "Error during search for 'Alice (Anne) Wiggins': TimeoutException: Message:"
    ]
   },
   {
@@ -57,5 +48,5 @@
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-13T07:46:42+00:00"
+ "finished_at": "2026-12-14T07:41:36+00:00"
 }
