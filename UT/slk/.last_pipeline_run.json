@@ -1,20 +1,20 @@
 {
  "mode": "daily",
- "started_at": "2026-12-16T07:02:08+00:00",
+ "started_at": "2026-12-17T07:01:55+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "SLKobi.py",
    "returncode": 0,
-   "seconds": 22,
+   "seconds": 26,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "SLK$.py",
    "returncode": 0,
-   "seconds": 125,
+   "seconds": 135,
    "error_count": 15,
    "error_lines": [
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
@@ -37,19 +37,19 @@
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 132,
+   "seconds": 92,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 32,
+   "seconds": 31,
    "error_count": 1,
    "error_lines": [
     "  -> Failed to get property value: Message:"
    ]
   }
  ],
- "finished_at": "2026-12-16T07:07:19+00:00"
+ "finished_at": "2026-12-17T07:06:39+00:00"
 }

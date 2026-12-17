@@ -1,23 +1,25 @@
 {
  "mode": "daily",
- "started_at": "2026-12-16T08:43:40+00:00",
+ "started_at": "2026-12-17T08:53:10+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 3,
+   "seconds": 5,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 122,
-   "error_count": 1,
+   "seconds": 366,
+   "error_count": 3,
    "error_lines": [
-    "Error during search for 'Audrey & Catherine Reeve': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=52427): Read timed out. (read timeout=120)"
+    "Error during search for 'Andrew Cassel Lunt': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=34719): Read timed out. (read timeout=120)",
+    "Error during search for 'Anett LeBlanc': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=37357): Read timed out. (read timeout=120)",
+    "Error during search for 'Perez Nosie': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=41217): Read timed out. (read timeout=120)"
    ]
   },
   {
@@ -35,5 +37,5 @@
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-16T08:45:47+00:00"
+ "finished_at": "2026-12-17T08:59:22+00:00"
 }
