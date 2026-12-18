@@ -1,41 +1,40 @@
 {
  "mode": "daily",
- "started_at": "2026-12-17T08:53:10+00:00",
+ "started_at": "2026-12-18T08:41:37+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 5,
+   "seconds": 10,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 366,
-   "error_count": 3,
+   "seconds": 243,
+   "error_count": 2,
    "error_lines": [
-    "Error during search for 'Andrew Cassel Lunt': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=34719): Read timed out. (read timeout=120)",
-    "Error during search for 'Anett LeBlanc': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=37357): Read timed out. (read timeout=120)",
-    "Error during search for 'Perez Nosie': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=41217): Read timed out. (read timeout=120)"
+    "Error during search for 'Ross Bryce': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=35787): Read timed out. (read timeout=120)",
+    "Error during search for 'Joseph Mehan': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=39231): Read timed out. (read timeout=120)"
    ]
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-17T08:59:22+00:00"
+ "finished_at": "2026-12-18T08:45:50+00:00"
 }

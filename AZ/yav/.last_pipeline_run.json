@@ -1,39 +1,41 @@
 {
  "mode": "daily",
- "started_at": "2026-12-17T09:07:54+00:00",
+ "started_at": "2026-12-18T08:55:17+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 9,
+   "seconds": 8,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 51,
-   "error_count": 1,
+   "seconds": 68,
+   "error_count": 3,
    "error_lines": [
-    "Error during search for 'Nancy Carol Shaver': Message:"
+    "Error during search for 'Mary Harden': Message:",
+    "Error during search for 'Andrew (Andy) David Marks': Message:",
+    "Error during search for 'Joal Harris Donovan': Message:"
    ]
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-17T09:08:55+00:00"
+ "finished_at": "2026-12-18T08:56:33+00:00"
 }
