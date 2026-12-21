@@ -1,72 +1,54 @@
 {
  "mode": "daily",
- "started_at": "2026-12-20T07:16:59+00:00",
+ "started_at": "2026-12-21T07:11:01+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 15,
+   "seconds": 5,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 3371,
-   "error_count": 34,
+   "seconds": 1579,
+   "error_count": 16,
    "error_lines": [
+    "Error during search for 'Janet Kranz': TimeoutException: Message:",
+    "Error during search for 'Janet Kramer': TimeoutException: Message:",
     "Error during search for 'Nancy Lea Gaynor (Jackson/Warneke)': TimeoutException: Message:",
     "Error during search for 'Lisa Bell': TimeoutException: Message:",
-    "Error during search for 'Norman (Norm) John Anderson': TimeoutException: Message:",
+    "Error during search for 'Estela Virtusio Ramos Ortega': TimeoutException: Message:",
     "Error during search for 'Lena Rogers': TimeoutException: Message:",
+    "Error during search for 'Norman (Norm) John Anderson': TimeoutException: Message:",
     "Error during search for 'Norman John ANDERSON': TimeoutException: Message:",
     "Error during search for 'John Joseph Finan': TimeoutException: Message:",
+    "Error during search for 'Susan Frow': TimeoutException: Message:",
+    "Error during search for 'Thomas Biss': TimeoutException: Message:",
     "Error during search for 'Robert Edward Woolley': TimeoutException: Message:",
     "Error during search for 'Clarice Drutz': TimeoutException: Message:",
     "Error during search for 'Esther Mena': TimeoutException: Message:",
-    "Error during search for 'Charles E. Stevenson Jr.': TimeoutException: Message:",
     "Error during search for 'Dr. Robert K. Vincent': TimeoutException: Message:",
-    "Error during search for 'Brianna (Bri) Marie Curtis': TimeoutException: Message:",
-    "Error during search for 'Marilyn Joann Prickett': TimeoutException: Message:",
-    "Error during search for 'Michael Parke Halloran': TimeoutException: Message:",
-    "Error during search for 'MARY WHITE': TimeoutException: Message:",
-    "Error during search for 'John Manuel Aldecoa': TimeoutException: Message:",
-    "Error during search for 'Andrew Robert Fornal': TimeoutException: Message:",
-    "Error during search for 'James Dolton Boswell': TimeoutException: Message:",
-    "Error during search for 'Nicholas Joseph Lewis': TimeoutException: Message:",
-    "Error during search for 'Patrick Donald Darling': TimeoutException: Message:",
-    "Error during search for 'Anthony Ross Accardo': TimeoutException: Message:",
-    "Error during search for 'Howard Gerard Rumph': TimeoutException: Message:",
-    "Error during search for 'Joyce Wilder': TimeoutException: Message:",
-    "Error during search for 'Douglas (Doug) Edward Jaggers': TimeoutException: Message:",
-    "Error during search for 'John B. Gajduko II': TimeoutException: Message:",
-    "Error during search for 'Marvin D. Jeter': TimeoutException: Message:",
-    "Error during search for 'Mary Ann Leverson': TimeoutException: Message:",
-    "Error during search for 'Jesse Ramirez': TimeoutException: Message:",
-    "Error during search for 'Cathleen Ann Kownacki': TimeoutException: Message:",
-    "Error during search for 'Joan S. Corson': TimeoutException: Message:",
-    "Error during search for 'Nancy Lois Rumph (Lawson)': TimeoutException: Message:",
-    "Error during search for 'Jacey Lynn Bauby': TimeoutException: Message:",
-    "Error during search for 'Gerald Clary': TimeoutException: Message:",
-    "Error during search for 'Steven Laidley Chamberlain': TimeoutException: Message:"
+    "Error during search for 'Charles E. Stevenson Jr.': TimeoutException: Message:"
    ]
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-20T08:13:26+00:00"
+ "finished_at": "2026-12-21T07:37:26+00:00"
 }

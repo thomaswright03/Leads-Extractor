@@ -1,6 +1,6 @@
 {
  "mode": "daily",
- "started_at": "2026-12-20T08:22:01+00:00",
+ "started_at": "2026-12-21T07:45:36+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
@@ -14,27 +14,24 @@
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 50,
-   "error_count": 2,
-   "error_lines": [
-    "Error during search for 'Brian Smith': Message:",
-    "Error during search for 'Robert \"Bob\" William Kocher': Message:"
-   ]
+   "seconds": 40,
+   "error_count": 0,
+   "error_lines": []
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-20T08:23:09+00:00"
+ "finished_at": "2026-12-21T07:46:34+00:00"
 }
