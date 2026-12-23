@@ -1,40 +1,43 @@
 {
  "mode": "daily",
- "started_at": "2026-12-22T08:37:00+00:00",
+ "started_at": "2026-12-23T08:58:12+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 4,
+   "seconds": 11,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 244,
-   "error_count": 2,
+   "seconds": 161,
+   "error_count": 5,
    "error_lines": [
-    "Error during search for 'Ann Moore': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=47907): Read timed out. (read timeout=120)",
-    "Error during search for 'Dorothy Jane Henry': ReadTimeoutError: HTTPConnectionPool(host='localhost', port=42371): Read timed out. (read timeout=120)"
+    "Error during search for 'Bernice Schnell': TimeoutException: Message:",
+    "Error during search for 'George Bauman': TimeoutException: Message:",
+    "Error during search for 'Ann Moore': TimeoutException: Message:",
+    "Error during search for 'Richard Benskin': TimeoutException: Message:",
+    "Error during search for 'Glennamae Biggs Lott': TimeoutException: Message:"
    ]
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-22T08:41:08+00:00"
+ "finished_at": "2026-12-23T09:01:06+00:00"
 }

@@ -1,39 +1,40 @@
 {
  "mode": "daily",
- "started_at": "2026-12-22T08:48:26+00:00",
+ "started_at": "2026-12-23T09:10:27+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 19,
+   "seconds": 9,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 69,
-   "error_count": 1,
+   "seconds": 59,
+   "error_count": 2,
    "error_lines": [
-    "Error during search for 'John Warren Oakes': Message:"
+    "Error during search for 'Pedro \"Pete\" Heredia': Message:",
+    "Error during search for 'Dennis Lloyd Wolters': Message:"
    ]
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-22T08:49:55+00:00"
+ "finished_at": "2026-12-23T09:11:37+00:00"
 }
