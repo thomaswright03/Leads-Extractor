@@ -1,40 +1,40 @@
 {
  "mode": "daily",
- "started_at": "2026-12-23T09:10:27+00:00",
+ "started_at": "2026-12-24T08:47:34+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 9,
+   "seconds": 12,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 59,
+   "seconds": 60,
    "error_count": 2,
    "error_lines": [
-    "Error during search for 'Pedro \"Pete\" Heredia': Message:",
-    "Error during search for 'Dennis Lloyd Wolters': Message:"
+    "Error during search for 'Mary Alice Stewart': Message:",
+    "Error during search for 'Jerry Zapata': Message:"
    ]
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 0,
+   "seconds": 1,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 0,
+   "seconds": 1,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-23T09:11:37+00:00"
+ "finished_at": "2026-12-24T08:48:48+00:00"
 }
