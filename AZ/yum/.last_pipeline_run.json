@@ -1,6 +1,6 @@
 {
  "mode": "daily",
- "started_at": "2026-12-24T08:42:12+00:00",
+ "started_at": "2026-12-25T08:11:20+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
@@ -14,24 +14,24 @@
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 212,
+   "seconds": 158,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 88,
+   "seconds": 63,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 15,
+   "seconds": 14,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-24T08:47:34+00:00"
+ "finished_at": "2026-12-25T08:15:22+00:00"
 }

@@ -1,40 +1,39 @@
 {
  "mode": "daily",
- "started_at": "2026-12-24T08:47:34+00:00",
+ "started_at": "2026-12-25T08:15:22+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 12,
+   "seconds": 4,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 60,
-   "error_count": 2,
+   "seconds": 86,
+   "error_count": 1,
    "error_lines": [
-    "Error during search for 'Mary Alice Stewart': Message:",
-    "Error during search for 'Jerry Zapata': Message:"
+    "Error during search for 'Edward Clauson': Message:"
    ]
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-24T08:48:48+00:00"
+ "finished_at": "2026-12-25T08:16:53+00:00"
 }
