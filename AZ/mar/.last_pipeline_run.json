@@ -1,33 +1,49 @@
 {
  "mode": "daily",
- "started_at": "2026-12-26T07:07:40+00:00",
+ "started_at": "2026-12-27T07:09:40+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 7,
+   "seconds": 5,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 1090,
-   "error_count": 11,
+   "seconds": 2649,
+   "error_count": 27,
    "error_lines": [
+    "Error during search for 'Loren J. Phillips': TimeoutException: Message:",
+    "Error during search for 'James McAuliffe Sr.': TimeoutException: Message:",
+    "Error during search for 'George Tracy': TimeoutException: Message:",
+    "Error during search for 'Marlene F. Wood (Nee: Julian)': TimeoutException: Message:",
+    "Error during search for 'David Beseler': TimeoutException: Message:",
+    "Error during search for 'Duane McIntyre': TimeoutException: Message:",
+    "Error during search for 'William L Chunn': TimeoutException: Message:",
     "Error during search for 'Pedro G. Heredia': TimeoutException: Message:",
     "Error during search for 'Carole Marie Johnson (Remler)': TimeoutException: Message:",
-    "Error during search for 'Sophia R. Dillon': TimeoutException: Message:",
     "Error during search for 'Alan Landers': TimeoutException: Message:",
+    "Error during search for 'Sophia R. Dillon': TimeoutException: Message:",
     "Error during search for 'Carol Elaine Painter Erickson': TimeoutException: Message:",
-    "Error during search for 'Adelaide (Liz) Elizabeth Klenzman': TimeoutException: Message:",
-    "Error during search for 'Helen Katherine Maahs': TimeoutException: Message:",
+    "Error during search for 'Virginia Fisher': TimeoutException: Message:",
+    "Error during search for 'Edmund Randolph Linkous': TimeoutException: Message:",
+    "Error during search for 'James L. Ohl': TimeoutException: Message:",
+    "Error during search for 'Donna Louise Meyer': TimeoutException: Message:",
     "Error during search for 'Dorothy Miller': TimeoutException: Message:",
-    "Error during search for 'Sharon Patricia Nedza': TimeoutException: Message:",
-    "Error during search for 'Merlue Frasier Davies': TimeoutException: Message:",
-    "Error during search for 'James Tedd Civilla': TimeoutException: Message:"
+    "Error during search for 'George Hand': TimeoutException: Message:",
+    "Error during search for 'Adelaide (Liz) Elizabeth Klenzman': TimeoutException: Message:",
+    "Error during search for 'Irene Elizabeth Kelley': TimeoutException: Message:",
+    "Error during search for 'Mar-Kay Lance Petty': TimeoutException: Message:",
+    "Error during search for 'Vicki Ann Davis': TimeoutException: Message:",
+    "Error during search for 'Helen Katherine Maahs': TimeoutException: Message:",
+    "Error during search for 'Judith (Judy) Leah Burch': TimeoutException: Message:",
+    "Error during search for 'Beverly June Nearmyer': TimeoutException: Message:",
+    "Error during search for 'Eddie Lee Washington': TimeoutException: Message:",
+    "Error during search for 'Mary Ellen Spurrier': TimeoutException: Message:"
    ]
   },
   {
@@ -45,5 +61,5 @@
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-26T07:25:57+00:00"
+ "finished_at": "2026-12-27T07:53:55+00:00"
 }

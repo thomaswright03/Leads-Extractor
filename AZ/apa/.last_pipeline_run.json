@@ -1,13 +1,13 @@
 {
  "mode": "daily",
- "started_at": "2026-12-26T07:25:57+00:00",
+ "started_at": "2026-12-27T07:53:55+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 18,
+   "seconds": 17,
    "error_count": 0,
    "error_lines": []
   },
@@ -28,10 +28,10 @@
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-26T07:26:25+00:00"
+ "finished_at": "2026-12-27T07:54:22+00:00"
 }
