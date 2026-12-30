@@ -1,20 +1,20 @@
 {
  "mode": "daily",
- "started_at": "2026-12-29T07:21:39+00:00",
+ "started_at": "2026-12-30T07:28:22+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 7,
+   "seconds": 17,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 6806,
+   "seconds": 6777,
    "error_count": 69,
    "error_lines": [
     "Error during search for 'Craig Stephen Smith': TimeoutException: Message:",
@@ -69,10 +69,10 @@
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 1,
+   "seconds": 0,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-29T09:15:13+00:00"
+ "finished_at": "2026-12-30T09:21:36+00:00"
 }

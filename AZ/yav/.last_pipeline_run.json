@@ -1,23 +1,28 @@
 {
  "mode": "daily",
- "started_at": "2026-12-29T09:25:47+00:00",
+ "started_at": "2026-12-30T09:33:01+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 5,
+   "seconds": 17,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 117,
-   "error_count": 1,
+   "seconds": 137,
+   "error_count": 6,
    "error_lines": [
-    "Error during search for 'Gary Lynn Ross': Message:"
+    "Error during search for 'Gary Lynn Ross': Message:",
+    "Error during search for 'Alvin Wayne Lann': Message:",
+    "Error during search for 'Melvin Wesley Pearce': Message:",
+    "Error during search for 'Gail Anne Eberle': Message:",
+    "Error during search for 'Dr. Mary Cecile Wilson Garmon': Message:",
+    "Error during search for 'Celia Sherwood Demman': Message:"
    ]
   },
   {
@@ -35,5 +40,5 @@
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-29T09:27:50+00:00"
+ "finished_at": "2026-12-30T09:35:36+00:00"
 }

@@ -1,37 +1,62 @@
 {
  "mode": "daily",
- "started_at": "2026-12-29T07:08:27+00:00",
- "ok": true,
- "failed_step": null,
+ "started_at": "2026-12-30T07:08:53+00:00",
+ "ok": false,
+ "failed_step": "DC.py",
  "steps": [
   {
    "script": "SLKobi.py",
    "returncode": 0,
-   "seconds": 19,
+   "seconds": 32,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "SLK$.py",
    "returncode": 0,
-   "seconds": 251,
+   "seconds": 459,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "DC.py",
-   "returncode": 0,
-   "seconds": 307,
-   "error_count": 0,
-   "error_lines": []
-  },
-  {
-   "script": "pricer.py",
-   "returncode": 0,
-   "seconds": 1,
-   "error_count": 0,
-   "error_lines": []
+   "returncode": 1,
+   "seconds": 398,
+   "error_count": 31,
+   "error_lines": [
+    "Error processing 'Richard Hart' (attempt 1/3): Message:",
+    "Error processing 'Richard Hart' (attempt 2/3): Message:",
+    "Giving up on 'Richard Hart' after 3 attempts: Message:",
+    "Error processing 'Ruth Christine Stewart (Jensen Whitaker)' (attempt 1/3): Message:",
+    "Error processing 'Ruth Christine Stewart (Jensen Whitaker)' (attempt 2/3): Message:",
+    "Giving up on 'Ruth Christine Stewart (Jensen Whitaker)' after 3 attempts: Message:",
+    "Error processing 'Robert (Rob) Norman Lewis Jr' (attempt 1/3): Message:",
+    "Error processing 'Robert (Rob) Norman Lewis Jr' (attempt 2/3): Message:",
+    "Giving up on 'Robert (Rob) Norman Lewis Jr' after 3 attempts: Message:",
+    "Error processing 'Jay Dee Clark' (attempt 1/3): Message:",
+    "Error processing 'Jay Dee Clark' (attempt 2/3): Message:",
+    "Giving up on 'Jay Dee Clark' after 3 attempts: Message:",
+    "Error processing 'Robert Dean Smith' (attempt 1/3): Message:",
+    "Error processing 'Robert Dean Smith' (attempt 2/3): Message:",
+    "Giving up on 'Robert Dean Smith' after 3 attempts: Message:",
+    "Error processing 'Dennis Wirick' (attempt 1/3): Message:",
+    "Error processing 'Dennis Wirick' (attempt 2/3): Message:",
+    "Giving up on 'Dennis Wirick' after 3 attempts: Message:",
+    "Error processing 'Amber Marjorie Koss Goddard' (attempt 1/3): Message:",
+    "Error processing 'Amber Marjorie Koss Goddard' (attempt 2/3): Message:",
+    "Giving up on 'Amber Marjorie Koss Goddard' after 3 attempts: Message:",
+    "Error processing 'George Steven Jasperson' (attempt 1/3): Message:",
+    "Error processing 'George Steven Jasperson' (attempt 2/3): Message:",
+    "Giving up on 'George Steven Jasperson' after 3 attempts: Message:",
+    "Error processing 'Victoriana Vigil Valerio' (attempt 1/3): Message:",
+    "Error processing 'Victoriana Vigil Valerio' (attempt 2/3): Message:",
+    "Giving up on 'Victoriana Vigil Valerio' after 3 attempts: Message:",
+    "Error processing 'Beverly Mitchell' (attempt 1/3): Message:",
+    "Error processing 'Beverly Mitchell' (attempt 2/3): Message:",
+    "Giving up on 'Beverly Mitchell' after 3 attempts: Message:",
+    "ERROR: all 10 Legacy.com lookups failed - no match could be checked."
+   ]
   }
  ],
- "finished_at": "2026-12-29T07:18:04+00:00"
+ "finished_at": "2026-12-30T07:23:41+00:00"
 }
