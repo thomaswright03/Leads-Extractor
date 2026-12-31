@@ -1,29 +1,32 @@
 {
  "mode": "daily",
- "started_at": "2026-12-30T07:02:13+00:00",
- "ok": false,
- "failed_step": "DC.py",
+ "started_at": "2026-12-31T07:02:28+00:00",
+ "ok": true,
+ "failed_step": null,
  "steps": [
   {
    "script": "SLKobi.py",
    "returncode": 0,
-   "seconds": 42,
+   "seconds": 13,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "SLK$.py",
    "returncode": 0,
-   "seconds": 121,
-   "error_count": 11,
+   "seconds": 138,
+   "error_count": 14,
    "error_lines": [
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
-    "[07:03:50] Error during search for Emond: TimeoutException: Message:",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
-    "[07:04:13] Error during search for Hennekes: TimeoutException: Message:",
+    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
+    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
+    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
+    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
+    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
@@ -32,31 +35,24 @@
   },
   {
    "script": "DC.py",
-   "returncode": 1,
-   "seconds": 238,
-   "error_count": 19,
+   "returncode": 0,
+   "seconds": 234,
+   "error_count": 0,
+   "error_lines": []
+  },
+  {
+   "script": "pricer.py",
+   "returncode": 0,
+   "seconds": 144,
+   "error_count": 5,
    "error_lines": [
-    "Error processing 'Jay Dee Clark' (attempt 1/3): Message:",
-    "Error processing 'Jay Dee Clark' (attempt 2/3): Message:",
-    "Giving up on 'Jay Dee Clark' after 3 attempts: Message:",
-    "Error processing 'Ruth Rowan Draper Crockatt' (attempt 1/3): Message:",
-    "Error processing 'Ruth Rowan Draper Crockatt' (attempt 2/3): Message:",
-    "Giving up on 'Ruth Rowan Draper Crockatt' after 3 attempts: Message:",
-    "Error processing 'Celia Sherwood Demman' (attempt 1/3): Message:",
-    "Error processing 'Celia Sherwood Demman' (attempt 2/3): Message:",
-    "Giving up on 'Celia Sherwood Demman' after 3 attempts: Message:",
-    "Error processing 'Linda Knudsen' (attempt 1/3): Message:",
-    "Error processing 'Linda Knudsen' (attempt 2/3): Message:",
-    "Giving up on 'Linda Knudsen' after 3 attempts: Message:",
-    "Error processing 'Leon Mahlum' (attempt 1/3): Message:",
-    "Error processing 'Leon Mahlum' (attempt 2/3): Message:",
-    "Giving up on 'Leon Mahlum' after 3 attempts: Message:",
-    "Error processing 'Neal Sorensen' (attempt 1/3): Message:",
-    "Error processing 'Neal Sorensen' (attempt 2/3): Message:",
-    "Giving up on 'Neal Sorensen' after 3 attempts: Message:",
-    "ERROR: all 6 Legacy.com lookups failed - no match could be checked."
+    "  -> Failed to get property value: Message:",
+    "  -> Failed to get property value: Message:",
+    "  -> Failed to get property value: Message:",
+    "  -> Failed to get property value: Message:",
+    "  -> Failed to get property value: Message:"
    ]
   }
  ],
- "finished_at": "2026-12-30T07:08:53+00:00"
+ "finished_at": "2026-12-31T07:11:16+00:00"
 }

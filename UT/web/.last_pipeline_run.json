@@ -1,47 +1,37 @@
 {
  "mode": "daily",
- "started_at": "2026-12-30T07:23:41+00:00",
- "ok": false,
- "failed_step": "DC.py",
+ "started_at": "2026-12-31T07:18:30+00:00",
+ "ok": true,
+ "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 17,
+   "seconds": 12,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 70,
+   "seconds": 60,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "DC.py",
-   "returncode": 1,
-   "seconds": 193,
-   "error_count": 16,
-   "error_lines": [
-    "Error processing 'Joan Douglas Earl' (attempt 1/3): Message:",
-    "Error processing 'Joan Douglas Earl' (attempt 2/3): Message:",
-    "Giving up on 'Joan Douglas Earl' after 3 attempts: Message:",
-    "Error processing 'Willy Miller' (attempt 1/3): Message:",
-    "Error processing 'Willy Miller' (attempt 2/3): Message:",
-    "Giving up on 'Willy Miller' after 3 attempts: Message:",
-    "Error processing 'Dennis Wirick' (attempt 1/3): Message:",
-    "Error processing 'Dennis Wirick' (attempt 2/3): Message:",
-    "Giving up on 'Dennis Wirick' after 3 attempts: Message:",
-    "Error processing 'Ricardo David Rodriguez' (attempt 1/3): Message:",
-    "Error processing 'Ricardo David Rodriguez' (attempt 2/3): Message:",
-    "Giving up on 'Ricardo David Rodriguez' after 3 attempts: Message:",
-    "Error processing 'Robert Michael Shrock' (attempt 1/3): Message:",
-    "Error processing 'Robert Michael Shrock' (attempt 2/3): Message:",
-    "Giving up on 'Robert Michael Shrock' after 3 attempts: Message:",
-    "ERROR: all 5 Legacy.com lookups failed - no match could be checked."
-   ]
+   "returncode": 0,
+   "seconds": 69,
+   "error_count": 0,
+   "error_lines": []
+  },
+  {
+   "script": "pricer.py",
+   "returncode": 0,
+   "seconds": 1,
+   "error_count": 0,
+   "error_lines": []
   }
  ],
- "finished_at": "2026-12-30T07:28:22+00:00"
+ "finished_at": "2026-12-31T07:20:53+00:00"
 }

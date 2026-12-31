@@ -1,38 +1,37 @@
 {
  "mode": "daily",
- "started_at": "2026-12-30T09:25:02+00:00",
- "ok": false,
- "failed_step": "DC.py",
+ "started_at": "2026-12-31T09:41:54+00:00",
+ "ok": true,
+ "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 17,
+   "seconds": 7,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 385,
+   "seconds": 329,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "DC.py",
-   "returncode": 1,
-   "seconds": 78,
-   "error_count": 7,
-   "error_lines": [
-    "Error processing 'Patricia (Pat) Ann Miller' (attempt 1/3): Message:",
-    "Error processing 'Patricia (Pat) Ann Miller' (attempt 2/3): Message:",
-    "Giving up on 'Patricia (Pat) Ann Miller' after 3 attempts: Message:",
-    "Error processing 'David Eugene Scott' (attempt 1/3): Message:",
-    "Error processing 'David Eugene Scott' (attempt 2/3): Message:",
-    "Giving up on 'David Eugene Scott' after 3 attempts: Message:",
-    "ERROR: all 2 Legacy.com lookups failed - no match could be checked."
-   ]
+   "returncode": 0,
+   "seconds": 32,
+   "error_count": 0,
+   "error_lines": []
+  },
+  {
+   "script": "pricer.py",
+   "returncode": 0,
+   "seconds": 15,
+   "error_count": 0,
+   "error_lines": []
   }
  ],
- "finished_at": "2026-12-30T09:33:01+00:00"
+ "finished_at": "2026-12-31T09:48:17+00:00"
 }
