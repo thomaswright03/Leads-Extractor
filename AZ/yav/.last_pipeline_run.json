@@ -1,24 +1,24 @@
 {
  "mode": "daily",
- "started_at": "2026-12-31T09:48:17+00:00",
+ "started_at": "2027-01-01T09:18:59+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 8,
+   "seconds": 7,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 74,
+   "seconds": 46,
    "error_count": 2,
    "error_lines": [
-    "Error during search for 'David Williams Sears': Message:",
-    "Error during search for 'Gary Lynn Ross': Message:"
+    "Error during search for 'Carolyn Elizabeth McMurrin (Hicks)': Message:",
+    "Error during search for 'Tom Thomasson': Message:"
    ]
   },
   {
@@ -36,5 +36,5 @@
    "error_lines": []
   }
  ],
- "finished_at": "2026-12-31T09:49:41+00:00"
+ "finished_at": "2027-01-01T09:19:54+00:00"
 }

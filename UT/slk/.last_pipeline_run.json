@@ -1,23 +1,22 @@
 {
  "mode": "daily",
- "started_at": "2026-12-31T07:02:28+00:00",
+ "started_at": "2027-01-01T07:02:24+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "SLKobi.py",
    "returncode": 0,
-   "seconds": 13,
+   "seconds": 21,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "SLK$.py",
    "returncode": 0,
-   "seconds": 138,
-   "error_count": 14,
+   "seconds": 116,
+   "error_count": 13,
    "error_lines": [
-    "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
     "/home/runner/work/Leads-Extractor/Leads-Extractor/UT/slk/SLK$.py:316: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.",
@@ -36,23 +35,20 @@
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 234,
+   "seconds": 153,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 144,
-   "error_count": 5,
+   "seconds": 60,
+   "error_count": 2,
    "error_lines": [
-    "  -> Failed to get property value: Message:",
-    "  -> Failed to get property value: Message:",
-    "  -> Failed to get property value: Message:",
     "  -> Failed to get property value: Message:",
     "  -> Failed to get property value: Message:"
    ]
   }
  ],
- "finished_at": "2026-12-31T07:11:16+00:00"
+ "finished_at": "2027-01-01T07:08:14+00:00"
 }
