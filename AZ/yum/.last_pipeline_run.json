@@ -1,37 +1,37 @@
 {
  "mode": "daily",
- "started_at": "2027-01-01T09:05:15+00:00",
+ "started_at": "2027-01-02T07:46:19+00:00",
  "ok": true,
  "failed_step": null,
  "steps": [
   {
    "script": "obi.py",
    "returncode": 0,
-   "seconds": 11,
+   "seconds": 14,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "$.py",
    "returncode": 0,
-   "seconds": 563,
+   "seconds": 92,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "DC.py",
    "returncode": 0,
-   "seconds": 234,
+   "seconds": 1,
    "error_count": 0,
    "error_lines": []
   },
   {
    "script": "pricer.py",
    "returncode": 0,
-   "seconds": 15,
+   "seconds": 1,
    "error_count": 0,
    "error_lines": []
   }
  ],
- "finished_at": "2027-01-01T09:18:59+00:00"
+ "finished_at": "2027-01-02T07:48:06+00:00"
 }
